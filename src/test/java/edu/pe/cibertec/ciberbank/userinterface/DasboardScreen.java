@@ -22,4 +22,7 @@ public class DasboardScreen {
 
     public static final Target BOTON_SERVICIOS =
             Target.the("acceso rapido servicios").located(By.id(PAQUETE + "btn_servicios"));
+
+    public static final Target BOTON_TRANSFERIR =
+            Target.the("acceso rápido transferencias").located(By.id(PAQUETE + "btn_transferir"));
 }

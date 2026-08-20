@@ -1,5 +1,6 @@
 package edu.pe.cibertec.ciberbank.stepdefinitions;
 
+import edu.pe.cibertec.ciberbank.questions.MensajeDeErrorVisible;
 import edu.pe.cibertec.ciberbank.questions.TextoDe;
 import edu.pe.cibertec.ciberbank.tasks.EsperarLaPantallaDeLogin;
 import edu.pe.cibertec.ciberbank.tasks.IniciarSesion;
@@ -62,7 +63,7 @@ public class LoginStepDefinitions {
     @Entonces("debería ver el mensaje de error {string}")
     public void deberia_ver_el_mensaje_de_error(String mensaje) {
         theActorInTheSpotlight().should(
-                seeThat("el mensaje de error del login", TextoDe.el(LoginScreen.ERROR_LOGIN), is(mensaje))
+                seeThat("el mensaje de error visible", MensajeDeErrorVisible.enPantalla(), is(mensaje))
         );
     }
 }
